@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 11a171dba63f405c9aa0a65dc5f83de8, type: 3}
+  m_Name: Shield.unimatorAudio
+  m_EditorClassIdentifier: Unimator.Audio::Unimator.Audio.UnimatorAudioTimelineAsset
+  animationClip: {fileID: 7400000, guid: 2b16f9512c7479044866686d0d8af789, type: 2}
+  defaultOutputGroup: {fileID: 0}
+  tracks:
+  - name: Track 1
+    muted: 0
+    outputGroup: {fileID: 0}
+  - name: Track 2
+    muted: 0
+    outputGroup: {fileID: 0}
+  - name: Track 3
+    muted: 0
+    outputGroup: {fileID: 0}
+  - name: Track 4
+    muted: 0
+    outputGroup: {fileID: 0}
+  segments:
+  - id: 02f08ace4527453cb8c30b2b38fdce04
+    resource: {fileID: 8300000, guid: 3d9a422cdd87204409a4047aa1ad92df, type: 3}
+    displayName: magicShirld
+    trackIndex: 0
+    startTime: 0
+    sourceOffset: 0
+    duration: 1.2096826
+    volume: 1
+    muted: 0
+    solo: 0

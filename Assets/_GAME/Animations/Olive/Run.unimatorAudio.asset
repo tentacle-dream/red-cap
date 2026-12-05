@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 11a171dba63f405c9aa0a65dc5f83de8, type: 3}
+  m_Name: Run.unimatorAudio
+  m_EditorClassIdentifier: Unimator.Audio::Unimator.Audio.UnimatorAudioTimelineAsset
+  animationClip: {fileID: 7400000, guid: 617d0abb6699ca64da8b13275ed5bb58, type: 2}
+  defaultOutputGroup: {fileID: 8398610443391980515, guid: 465bf7962c2a2ee46a3b525d12f12864, type: 2}
+  tracks:
+  - name: Track 1
+    muted: 0
+    outputGroup: {fileID: 0}
+  - name: Track 2
+    muted: 0
+    outputGroup: {fileID: 0}
+  - name: Track 3
+    muted: 0
+    outputGroup: {fileID: 0}
+  - name: Track 4
+    muted: 0
+    outputGroup: {fileID: 0}
+  segments:
+  - id: f6c8e6a6c9d74abda715c054c4a3314a
+    resource: {fileID: 6418180475301049370, guid: 1d522136fa1ed8f4086eadd9d8d9ba4f, type: 2}
+    displayName: Steps
+    trackIndex: 0
+    startTime: 0.43333334
+    sourceOffset: 0
+    duration: 1
+    volume: 1
+    muted: 0
+    solo: 0
+  - id: 8c29743f90b847d99cc0405040c3e907
+    resource: {fileID: 6418180475301049370, guid: 1d522136fa1ed8f4086eadd9d8d9ba4f, type: 2}
+    displayName: Steps
+    trackIndex: 1
+    startTime: 0.9
+    sourceOffset: 0
+    duration: 1
+    volume: 1
+    muted: 0
+    solo: 0

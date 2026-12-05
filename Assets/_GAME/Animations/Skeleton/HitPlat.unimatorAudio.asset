@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 11a171dba63f405c9aa0a65dc5f83de8, type: 3}
+  m_Name: HitPlat.unimatorAudio
+  m_EditorClassIdentifier: Unimator.Audio::Unimator.Audio.UnimatorAudioTimelineAsset
+  animationClip: {fileID: 7400000, guid: b7bb030f0959929408be3e63168dfac2, type: 2}
+  defaultOutputGroup: {fileID: 8398610443391980515, guid: 465bf7962c2a2ee46a3b525d12f12864, type: 2}
+  tracks:
+  - name: Track 1
+    muted: 0
+    outputGroup: {fileID: 0}
+  - name: Track 2
+    muted: 0
+    outputGroup: {fileID: 0}
+  - name: Track 3
+    muted: 0
+    outputGroup: {fileID: 0}
+  - name: Track 4
+    muted: 0
+    outputGroup: {fileID: 0}
+  segments:
+  - id: fe8d2c638102486eaedca25f8c172962
+    resource: {fileID: 8300000, guid: 2e7f457ba4e1f984ca63d65a4c075660, type: 3}
+    displayName: hi
+    trackIndex: 0
+    startTime: 0
+    sourceOffset: 0
+    duration: 1.3037188
+    volume: 1
+    muted: 0
+    solo: 0

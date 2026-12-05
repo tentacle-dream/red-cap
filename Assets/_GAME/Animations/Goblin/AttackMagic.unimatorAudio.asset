@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 11a171dba63f405c9aa0a65dc5f83de8, type: 3}
+  m_Name: AttackMagic.unimatorAudio
+  m_EditorClassIdentifier: Unimator.Audio::Unimator.Audio.UnimatorAudioTimelineAsset
+  animationClip: {fileID: 7400000, guid: 268d8c7df0fd2844da4eaad75f79a587, type: 2}
+  defaultOutputGroup: {fileID: 8398610443391980515, guid: 465bf7962c2a2ee46a3b525d12f12864, type: 2}
+  tracks:
+  - name: Track 1
+    muted: 0
+    outputGroup: {fileID: 0}
+  - name: Track 2
+    muted: 0
+    outputGroup: {fileID: 0}
+  - name: Track 3
+    muted: 0
+    outputGroup: {fileID: 0}
+  - name: Track 4
+    muted: 0
+    outputGroup: {fileID: 0}
+  segments:
+  - id: 7f769f0cd0254041bd5ce5eeaa7e19b0
+    resource: {fileID: 8300000, guid: beae03dcf7ff6944cbb514643e07e1c6, type: 3}
+    displayName: FireboltPrepare
+    trackIndex: 0
+    startTime: 0.5
+    sourceOffset: 0
+    duration: 1.0710204
+    volume: 1
+    muted: 0
+    solo: 0
+  - id: dba1e173e8f746948724c0f18d185831
+    resource: {fileID: 8300000, guid: 1977616750b2db543a21e34d1996ceb9, type: 3}
+    displayName: FIreboltFly
+    trackIndex: 1
+    startTime: 1.55
+    sourceOffset: 0
+    duration: 1.5489796
+    volume: 1
+    muted: 0
+    solo: 0

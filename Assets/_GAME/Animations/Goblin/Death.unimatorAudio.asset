@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 11a171dba63f405c9aa0a65dc5f83de8, type: 3}
+  m_Name: Death.unimatorAudio
+  m_EditorClassIdentifier: Unimator.Audio::Unimator.Audio.UnimatorAudioTimelineAsset
+  animationClip: {fileID: 7400000, guid: 89b90d872a083234296d30b3985d20a7, type: 2}
+  defaultOutputGroup: {fileID: 8398610443391980515, guid: 465bf7962c2a2ee46a3b525d12f12864, type: 2}
+  tracks:
+  - name: Track 1
+    muted: 0
+    outputGroup: {fileID: 0}
+  - name: Track 2
+    muted: 0
+    outputGroup: {fileID: 0}
+  - name: Track 3
+    muted: 0
+    outputGroup: {fileID: 0}
+  - name: Track 4
+    muted: 0
+    outputGroup: {fileID: 0}
+  segments:
+  - id: fdf5cb4e91f94dddb4d789f853a9dc0a
+    resource: {fileID: 8300000, guid: 0f755ef9ab8757e42b62c251fd58b548, type: 3}
+    displayName: GoblinDead
+    trackIndex: 0
+    startTime: 0
+    sourceOffset: 0
+    duration: 0.68136054
+    volume: 1
+    muted: 0
+    solo: 0

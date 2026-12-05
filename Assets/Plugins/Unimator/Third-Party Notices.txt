@@ -1,0 +1,20 @@
+Third-Party Notices for Unimator
+
+Unimator includes the following third-party software:
+
+OggVorbisEncoder
+Copyright (c) 2016 Steve Lillis
+License: MIT License
+Source project: https://github.com/SteveLillis/.NET-Ogg-Vorbis-Encoder
+
+The complete MIT license text is distributed with the package as OggVorbisEncoder.LICENSE.txt
+
+The bundled encoder includes local PCM overlap-buffer initialization and framework compatibility changes
+
+NVorbis
+Copyright (c) 2020 Andrew Ward
+License: MIT License
+Source project: https://github.com/NVorbis/NVorbis
+Version: 0.10.5 (519d4e2aae7d6a4d5bab552ec5c1e517e9c78855)
+
+The complete MIT license text is distributed with the package as NVorbis.LICENSE.txt

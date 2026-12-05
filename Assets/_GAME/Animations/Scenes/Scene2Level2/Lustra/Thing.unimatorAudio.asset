@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 11a171dba63f405c9aa0a65dc5f83de8, type: 3}
+  m_Name: Thing.unimatorAudio
+  m_EditorClassIdentifier: Unimator.Audio::Unimator.Audio.UnimatorAudioTimelineAsset
+  animationClip: {fileID: 7400000, guid: 6c6a739d3b3d1d8408cdfdf9066b8929, type: 2}
+  defaultOutputGroup: {fileID: 8398610443391980515, guid: 465bf7962c2a2ee46a3b525d12f12864, type: 2}
+  tracks:
+  - name: Track 1
+    muted: 0
+    outputGroup: {fileID: 0}
+  - name: Track 2
+    muted: 0
+    outputGroup: {fileID: 0}
+  - name: Track 3
+    muted: 0
+    outputGroup: {fileID: 0}
+  - name: Track 4
+    muted: 0
+    outputGroup: {fileID: 0}
+  segments:
+  - id: e241532dabe547038197cf867d7a932e
+    resource: {fileID: 8300000, guid: e19d1ad0bb83d4843992de66a3678a05, type: 3}
+    displayName: Chains
+    trackIndex: 0
+    startTime: 0
+    sourceOffset: 0
+    duration: 7.583991
+    volume: 1
+    muted: 0
+    solo: 0
+  - id: 59a66188516c44349512cb675f9f729c
+    resource: {fileID: 8300000, guid: e9fde00eb0da1e74bb2d13512dbf7c05, type: 3}
+    displayName: Falling
+    trackIndex: 1
+    startTime: 0.6
+    sourceOffset: 0
+    duration: 15.695987
+    volume: 1
+    muted: 0
+    solo: 0

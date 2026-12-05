@@ -1,0 +1,11 @@
+.unimator-cursor-resize-horizontal {
+    cursor: resize-horizontal;
+}
+
+.unimator-cursor-resize-vertical {
+    cursor: resize-vertical;
+}
+
+.unimator-cursor-move {
+    cursor: move-arrow;
+}
